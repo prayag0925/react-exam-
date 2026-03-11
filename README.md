@@ -1,16 +1,27 @@
-# React + Vite
+🎓 **Student Management System (React JS Project)**
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a **Student Management System** developed using **React JS**. The main purpose of this application is to manage student information efficiently through a simple and user-friendly interface. The system allows users to **view, add, update, and delete student records** easily.
 
-Currently, two official plugins are available:
+The project uses **React Router** for navigation between pages and **Redux** for managing application state. A **JSON Server** is used as a mock backend to store and manage student data. The application also uses **Bootstrap** to create a modern and responsive user interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+✨ **Key Features:**
 
-## React Compiler
+* 📋 View a list of all students
+* ➕ Add new student details
+* ✏️ Update existing student information
+* ❌ Delete student records
+* 🔍 Sorting and filtering of student data
+* 🔐 Basic user authentication for secure access
+* 🧭 Navigation using a responsive Navbar
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+⚙️ **Technologies Used:**
 
-## Expanding the ESLint configuration
+* ⚛️ React JS
+* 🧭 React Router DOM
+* 🗂️ Redux & Redux Thunk
+* 🗄️ JSON Server (Mock API)
+* 🎨 Bootstrap for UI styling
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+*screenshot: <img width="1920" height="1020" alt="Screenshot 2026-03-10 200548" src="https://github.com/user-attachments/assets/7a338967-757c-4b64-b87a-efe1020f558f" />
+<img width="1920" height="571" alt="Screenshot 2026-03-10 200557" src="https://github.com/user-attachments/assets/ebf8c90e-0b1d-4868-a279-690ac255184c" />
+
