@@ -1,0 +1,31 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Rahul",
+      "roll": "101",
+      "class": "10"
+    },
+    {
+      "id": 2,
+      "name": "Priya",
+      "roll": "102",
+      "class": "9"
+    },
+
+    {
+      "id": 3,
+      "name": "raj",
+      "roll": "109",
+      "class": "10"
+    },
+
+    {
+      "id": 4,
+      "name": "jignesh",
+      "roll": "155",
+      "class": "11"
+    } 
+    
+  ]
+}
